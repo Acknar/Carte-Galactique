@@ -1,0 +1,57 @@
+{
+  "id": "carte-galactique",
+  "title": "Carte Galactique",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "description": "<p><span style=\"border:0px;font-family:'gg sans', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;margin:0px;padding:0px;vertical-align:baseline;outline:0px;color:oklab(0.952614 0.000793397 -0.00253761);font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:left;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:break-spaces;background-color:oklab(0.678888 0.00325716 -0.011175 / 0.0784314);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Ce module offre une carte galactique interactive faite en respectant la nouvelle carte galactique sortie par Disney. Les pins sur la carte ouvre les journaux détaillés des planètes associés. Actuellement, les fiches des planètes présentent des descriptions mais l'ambition du projet serait d'associer des mini-aventures sur chacune de ces planètes.</span></p><p></p><p><span style=\"border:0px;font-family:'gg sans', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;margin:0px;padding:0px;vertical-align:baseline;outline:0px;color:oklab(0.952614 0.000793397 -0.00253761);font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:left;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:break-spaces;background-color:oklab(0.678888 0.00325716 -0.011175 / 0.0784314);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Le module ajoute plein d'autres éléments concernant les vaisseaux et le voyage spatiale, comme des tables aléatoires et des macros. Il ajoute également des scènes de plans de vaisseaux et cockpits en hyperespace associés pour vos transitions de scènes et les temps de voyage. Le modules à été fait pour la Guerre des Clones donc ne contient pas de références aux événements postérieurs mais peut facilement convenir à d'autres périodes.</span></p><p></p><p><span style=\"border:0px;font-family:'gg sans', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;margin:0px;padding:0px;vertical-align:baseline;outline:0px;color:oklab(0.952614 0.000793397 -0.00253761);font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:left;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:break-spaces;background-color:oklab(0.678888 0.00325716 -0.011175 / 0.0784314);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Dans ce module se trouve actuellement:</span></p><ul><li><p><span style=\"border:0px;font-family:inherit;font-size:16px;font-style:inherit;font-weight:inherit;margin:0px;padding:0px;vertical-align:baseline;outline:0px\">Scène Carte Galactique</span></p></li><li><p><span style=\"border:0px;font-family:inherit;font-size:16px;font-style:inherit;font-weight:inherit;margin:0px;padding:0px;vertical-align:baseline;outline:0px\">+140 fiches planètes</span></p></li><li><p><span style=\"border:0px;font-family:inherit;font-size:16px;font-style:inherit;font-weight:inherit;margin:0px;padding:0px;vertical-align:baseline;outline:0px\">12 scènes plans de vaisseaux et cockpits</span></p></li><li><p><span style=\"border:0px;font-family:inherit;font-size:16px;font-style:inherit;font-weight:inherit;margin:0px;padding:0px;vertical-align:baseline;outline:0px\">3 tables aléatoires</span></p></li><li><p><span style=\"border:0px;font-family:inherit;font-size:16px;font-style:inherit;font-weight:inherit;margin:0px;padding:0px;vertical-align:baseline;outline:0px\">2 macros</span></p></li></ul>",
+  "authors": [
+    {
+      "name": "Tom",
+      "discord": "tom3086",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "cartegalactique",
+      "label": "Carte Galactique des aventures",
+      "path": "packs/cartegalactique",
+      "type": "Adventure",
+      "system": "starwarsffg",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "relationships": {
+    "recommends": [
+      {
+        "id": "campaign-codex",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "wgtgm-mini-calendar",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "simplefog",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "backgroundless-pins",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  }
+}
